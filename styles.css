@@ -1,0 +1,21 @@
+@font-face {
+    font-family: 'Copper Plate Bold Gothic';
+    src: url('Copperplate\ Gothic\ Bold.otf') format('otf');
+    font-weight: normal;
+    font-style: normal;
+}
+
+
+.text-responsive {
+    font-size: 32px;
+}
+
+.copper-plate {
+    font-family: 'Copper Plate Bold Gothic';
+}
+
+@media screen and (max-height: 800px) {
+    .text-responsive {
+        font-size: 16px !important;
+    }
+}
